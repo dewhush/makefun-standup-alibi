@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Sorry I missed standup — my yesterday update was still loading, and by the time it finished, it had become today's blocker.";
+  "Missed standup, sorry — I was stuck in a meeting about why our meetings run long. It ran long. Yesterday's update: still in that meeting.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
